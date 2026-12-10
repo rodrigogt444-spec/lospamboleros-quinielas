@@ -56,9 +56,9 @@ window.QUINIELA = {
     },
     {
       "local": "San Luis",
-      "visitante": "Mazatlán",
+      "visitante": "Atlante",
       "logoLocal": "https://i.pinimg.com/236x/91/12/76/911276d46a18b1a2b977c3c14c2d07d4.jpg",
-      "logoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/20702.png"
+      "logoVisitante": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQOqQlgL3jIcqSHlTBPfjDG4URQYyVhNPwnw3AyHEPzVw&s=10"
     }
   ]
 };
